@@ -23,6 +23,7 @@ public:
             cout<<"X";
         }
     }
+// Ve Khung cho Ran
     void VeKhung(){
         for (int i= MINX ; i <= MAXX ; i++)
             for (int j= MINX ; j <= MAXY ; j++)
@@ -31,7 +32,7 @@ public:
                     printf("+");
                 }
     }
-
+// Di chuyen
     void DiChuyen(int Huong){
         for (int i = DoDai-1; i>0;i--)
             A[i] = A[i-1];
